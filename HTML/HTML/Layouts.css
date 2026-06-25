@@ -1,0 +1,44 @@
+span{display: block;}
+
+spam{
+    display: inline;
+    width: 200px;
+    height: 100;
+    background: red;
+}
+div{
+    /*display: none;*/
+    /*visibility: hidden;*/
+    overflow: hidden; /*Hides the excess context*/
+    overflow: visible; /*shows the excess content*/
+}
+
+
+/*position properties*/
+div{
+    /*position: static; */
+    position:relative;
+    top: 20px;
+    left: 20px;
+}
+.parent{
+    position: relative;
+}
+.child{
+    position: absolute;
+    top: 0px;
+    right:0px;
+}
+div{
+    position:fixed;
+    bottom:40px;
+    right:40px;
+}
+h1{
+    position:sticky;
+    top:0;
+}
+.container{
+    display:flex;
+    flex-direction: row-reverse;
+}

@@ -1,0 +1,285 @@
+/* =========================
+   CSS VARIABLES
+========================= */
+:root{
+    --primary-color:#2563eb;
+    --secondary-color:#f97316;
+    --text-color:#333;
+    --bg-color:#f4f4f4;
+}
+
+/* =========================
+   GENERAL STYLING
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:var(--bg-color);
+    color:var(--text-color);
+    line-height:1.6;
+}
+
+/* =========================
+   HEADER / HERO SECTION
+========================= */
+.hero{
+    background-color:#000;
+    background-image:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+
+    height:100vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Navigation */
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    position:absolute;
+    top:0;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+
+    /* Transition */
+    transition:all 0.4s ease;
+}
+
+/* Hover Effects */
+nav ul li a:hover{
+    color:var(--secondary-color);
+    transform:scale(1.1);
+}
+
+.hero-content{
+    animation:fadeIn 2s ease;
+}
+
+.hero-content h2{
+    font-size:3rem;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:var(--primary-color);
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+.skills-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill{
+    background:var(--primary-color);
+    color:white;
+    padding:15px 25px;
+    border-radius:10px;
+    cursor:pointer;
+
+    transition:all 0.4s ease;
+}
+
+/* Scale + Rotate */
+.skill:hover{
+    transform:scale(1.15) rotate(5deg);
+    background:var(--secondary-color);
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+.project-card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+
+    transition:all 0.4s ease;
+}
+
+/* translateY */
+.project-card:hover{
+    transform:translateY(-12px);
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+#contact{
+    text-align:center;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    background:var(--primary-color);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* =========================
+   TRANSFORM EXAMPLES
+========================= */
+.hero-content h2:hover{
+    transform:skew(5deg,2deg);
+    transition:0.5s;
+}
+
+.hero-content p:hover{
+    transform:translateX(15px);
+    transition:0.5s;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+/* Fade In */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* Slide In */
+@keyframes slideIn{
+    from{
+        transform:translateX(-100px);
+        opacity:0;
+    }
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+
+/* Bounce */
+@keyframes bounce{
+    0%,20%,50%,80%,100%{
+        transform:translateY(0);
+    }
+    40%{
+        transform:translateY(-20px);
+    }
+    60%{
+        transform:translateY(-10px);
+    }
+}
+
+/* Animation Classes */
+.fade-in{
+    animation:fadeIn 2s ease;
+}
+
+.slide-in{
+    animation:slideIn 1.5s ease;
+}
+
+.bounce{
+    animation:bounce 2s;
+}
+
+/* =========================
+   MEDIA QUERIES
+========================= */
+
+/* Mobile */
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+        margin-top:10px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    .hero-content h2{
+        font-size:2rem;
+    }
+
+    .skills-container{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+/* Tablet */
+@media (min-width:769px) and (max-width:1024px){
+
+    .hero-content h2{
+        font-size:2.5rem;
+    }
+
+    section{
+        padding:50px 8%;
+    }
+}
+
+/* Large Screens */
+@media (min-width:1200px){
+
+    body{
+        font-size:18px;
+    }
+
+    .hero-content h2{
+        font-size:4rem;
+    }
+}

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+
+    </head>
+    <style>
+        /*Selectors  */
+
+    </style>
+    <body>
+        <center>
+    </body>
+        <!--css can be applide in 3 ways
+        1. inline css
+        2. internal css
+        3. external css-->
+        <h1 style="color: brown">Welocom to chalapathi</h1>
+        <p style="font-size:20px;color: blueviolet;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">learn today lead tommorrow</p>
+    </center>
+
+</html>
+
+-----------------------------------------------------------------------------------------------
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>City Hospital</title>
+
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f8fb;
+        }
+
+        /* Header */
+        header {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Sections */
+        section {
+            padding: 20px;
+            margin: 15px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #0077b6;
+        }
+
+        /* Doctors Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 1px solid #555;
+        }
+
+        th {
+            background-color: #0077b6;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Appointment Form */
+        form {
+            width: 50%;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #999;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        /* Contact Section */
+        .emergency {
+            color: red;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Multimedia */
+        .media {
+            margin-top: 15px;
+        }
+
+        audio, video, iframe {
+            display: block;
+            margin: 15px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>City Hospital</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Hospital -->
+    <section id="about">
+        <h2>About Our Hospital</h2>
+        <p>
+            City Hospital is committed to providing high-quality healthcare
+            services with experienced doctors, advanced medical facilities,
+            and 24/7 emergency support.
+        </p>
+    </section>
+
+    <!-- Doctors Table -->
+    <section id="doctors">
+        <h2>Our Doctors</h2>
+
+        <table>
+            <tr>
+                <th>Doctor Name</th>
+                <th>Specialization</th>
+                <th>Experience</th>
+            </tr>
+            <tr>
+                <td>Dr. Rajesh Kumar</td>
+                <td>Cardiologist</td>
+                <td>12 Years</td>
+            </tr>
+            <tr>
+                <td>Dr. Priya Sharma</td>
+                <td>Neurologist</td>
+                <td>10 Years</td>
+            </tr>
+            <tr>
+                <td>Dr. Anil Reddy</td>
+                <td>Orthopedic</td>
+                <td>8 Years</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Appointment Form -->
+    <section id="appointment">
+        <h2>Book an Appointment</h2>
+
+        <form>
+            <label>Patient Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Department</label>
+            <select>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+            </select>
+
+            <label>Message</label>
+            <textarea rows="4"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>📍 Address: Vijayawada, Andhra Pradesh</p>
+        <p>📞 Phone: +91 9876543210</p>
+
+        <p class="emergency">
+            🚑 Emergency Helpline: 108 (Available 24/7)
+        </p>
+    </section>
+
+    <!-- Multimedia Section -->
+    <section>
+        <h2>Hospital Facilities</h2>
+
+        <div class="media">
+            <audio controls>
+                <source src="hospital-audio.mp3" type="audio/mpeg">
+            </audio>
+
+            <video width="400" controls>
+                <source src="hospital-video.mp4" type="video/mp4">
+            </video>
+
+            <iframe width="400" height="250"
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Hospital Tour">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 City Hospital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
